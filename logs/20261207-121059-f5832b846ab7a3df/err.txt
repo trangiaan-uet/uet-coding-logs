@@ -1,0 +1,45 @@
+=== #1 ===
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-qzhyy33d\main.py", line 15
+    """dsach= list(map(int,input().split()))
+    ^
+SyntaxError: unterminated triple-quoted string literal (detected at line 25)
+=== #2 ===
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-enf55pjq\main.py", line 15
+    """dsach= list(map(int,input().split()))
+    ^
+SyntaxError: unterminated triple-quoted string literal (detected at line 25)
+=== #3 ===
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-0z26zqkx\main.py", line 15
+    """dsach= list(map(int,input().split()))
+    ^
+SyntaxError: unterminated triple-quoted string literal (detected at line 25)
+=== #4 ===
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-04z_8h_8\main.py", line 15
+    """dsach= list(map(int,input().split()))
+    ^
+SyntaxError: unterminated triple-quoted string literal (detected at line 25)
+=== #5 ===
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-zipguvg8\main.py", line 15
+    """dsach= list(map(int,input().split()))
+    ^
+SyntaxError: unterminated triple-quoted string literal (detected at line 25)
+=== #6 ===
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-lrqut7ws\main.py", line 15
+    """dsach= list(map(int,input().split()))
+    ^
+SyntaxError: unterminated triple-quoted string literal (detected at line 25)
+=== #7 ===
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-dkkiao2d\main.py", line 15
+    """dsach= list(map(int,input().split()))
+    ^
+SyntaxError: unterminated triple-quoted string literal (detected at line 25)
+=== #8 ===
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-bnfhucv7\main.py", line 15
+    """dsach= list(map(int,input().split()))
+    ^
+SyntaxError: unterminated triple-quoted string literal (detected at line 25)
+=== #9 ===
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-ilfqq2jd\main.py", line 15
+    """dsach= list(map(int,input().split()))
+    ^
+SyntaxError: unterminated triple-quoted string literal (detected at line 25)
