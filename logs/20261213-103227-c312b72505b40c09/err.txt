@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-sjuq0_ap\main.py", line 1, in <module>
+    a=tuple(map(input().split()))
+            ~~~^^^^^^^^^^^^^^^^^
+TypeError: map() must have at least two arguments.
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-s309su3q\main.py", line 1, in <module>
+    a=tuple(map(input().split()))
+            ~~~^^^^^^^^^^^^^^^^^
+TypeError: map() must have at least two arguments.
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-0h2j0_9f\main.py", line 1, in <module>
+    a=tuple(map(input().split()))
+            ~~~^^^^^^^^^^^^^^^^^
+TypeError: map() must have at least two arguments.
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-cmaelu6x\main.py", line 1, in <module>
+    a=tuple(map(input().split()))
+            ~~~^^^^^^^^^^^^^^^^^
+TypeError: map() must have at least two arguments.
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-q2eza06c\main.py", line 1, in <module>
+    a=tuple(map(input().split()))
+            ~~~^^^^^^^^^^^^^^^^^
+TypeError: map() must have at least two arguments.

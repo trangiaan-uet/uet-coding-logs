@@ -1,0 +1,20 @@
+=== #1 ===
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-vok9oo4e\main.py", line 3
+    for  k in input().split():
+IndentationError: unexpected indent
+=== #2 ===
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-8i8zw3a5\main.py", line 3
+    for  k in input().split():
+IndentationError: unexpected indent
+=== #3 ===
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-lkgspi5u\main.py", line 3
+    for  k in input().split():
+IndentationError: unexpected indent
+=== #4 ===
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-g455aw1b\main.py", line 3
+    for  k in input().split():
+IndentationError: unexpected indent
+=== #5 ===
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-sju0c8qs\main.py", line 3
+    for  k in input().split():
+IndentationError: unexpected indent

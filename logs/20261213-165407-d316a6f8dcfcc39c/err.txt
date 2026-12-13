@@ -1,0 +1,20 @@
+=== #1 ===
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-jp7iukle\main.py", line 7
+    dic['age']=int(b[-4:]-c
+                  ^
+SyntaxError: '(' was never closed
+=== #2 ===
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-7r9n46eg\main.py", line 7
+    dic['age']=int(b[-4:]-c
+                  ^
+SyntaxError: '(' was never closed
+=== #3 ===
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-wdcw16nf\main.py", line 7
+    dic['age']=int(b[-4:]-c
+                  ^
+SyntaxError: '(' was never closed
+=== #4 ===
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-2_hv9oz2\main.py", line 7
+    dic['age']=int(b[-4:]-c
+                  ^
+SyntaxError: '(' was never closed

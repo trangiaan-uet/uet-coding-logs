@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-223ibcpa\main.py", line 15, in <module>
+    for k,v in r.items():
+               ^^^^^^^
+AttributeError: 'list' object has no attribute 'items'
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-rvrf8yz0\main.py", line 15, in <module>
+    for k,v in r.items():
+               ^^^^^^^
+AttributeError: 'list' object has no attribute 'items'
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-gtxr1zrs\main.py", line 15, in <module>
+    for k,v in r.items():
+               ^^^^^^^
+AttributeError: 'list' object has no attribute 'items'
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-zwu31vh9\main.py", line 15, in <module>
+    for k,v in r.items():
+               ^^^^^^^
+AttributeError: 'list' object has no attribute 'items'
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-20pkaozj\main.py", line 15, in <module>
+    for k,v in r.items():
+               ^^^^^^^
+AttributeError: 'list' object has no attribute 'items'

@@ -1,0 +1,20 @@
+=== #1 ===
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-xluzpeh9\main.py", line 5
+    if(int(b[-4:])>=c:
+                     ^
+SyntaxError: invalid syntax
+=== #2 ===
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-ohlcu1s9\main.py", line 5
+    if(int(b[-4:])>=c:
+                     ^
+SyntaxError: invalid syntax
+=== #3 ===
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-x2o02050\main.py", line 5
+    if(int(b[-4:])>=c:
+                     ^
+SyntaxError: invalid syntax
+=== #4 ===
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-ra_44ug4\main.py", line 5
+    if(int(b[-4:])>=c:
+                     ^
+SyntaxError: invalid syntax

@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-tau4hxue\main.py", line 9
+    if i]<j:
+        ^
+SyntaxError: unmatched ']'
+=== #2 ===
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-digmnl8d\main.py", line 9
+    if i]<j:
+        ^
+SyntaxError: unmatched ']'
+=== #3 ===
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-jhadgf8e\main.py", line 9
+    if i]<j:
+        ^
+SyntaxError: unmatched ']'
+=== #4 ===
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-ztqhkb5q\main.py", line 9
+    if i]<j:
+        ^
+SyntaxError: unmatched ']'
+=== #5 ===
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-piqk5teu\main.py", line 9
+    if i]<j:
+        ^
+SyntaxError: unmatched ']'

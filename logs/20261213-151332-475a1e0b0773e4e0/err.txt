@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-7jbofk4w\main.py", line 15, in <module>
+    print (str(i).values())
+           ^^^^^^^^^^^^^
+AttributeError: 'str' object has no attribute 'values'
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-2wwle44p\main.py", line 15, in <module>
+    print (str(i).values())
+           ^^^^^^^^^^^^^
+AttributeError: 'str' object has no attribute 'values'
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-g_mjletu\main.py", line 15, in <module>
+    print (str(i).values())
+           ^^^^^^^^^^^^^
+AttributeError: 'str' object has no attribute 'values'
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-lvs81_9u\main.py", line 15, in <module>
+    print (str(i).values())
+           ^^^^^^^^^^^^^
+AttributeError: 'str' object has no attribute 'values'
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-56f3s72s\main.py", line 15, in <module>
+    print (str(i).values())
+           ^^^^^^^^^^^^^
+AttributeError: 'str' object has no attribute 'values'

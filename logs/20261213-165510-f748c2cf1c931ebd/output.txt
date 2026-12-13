@@ -1,0 +1,12 @@
+=== #1 ===
+Nguyen Van A
+{'name': '', 'age': ''}
+=== #2 ===
+Donald Trump
+{'name': '', 'age': ''}
+=== #3 ===
+Nguyen Dinh Bac
+{'name': '', 'age': ''}
+=== #4 ===
+MU Vo Dich
+{'name': 'MU Vo Dich', 'age': 2}

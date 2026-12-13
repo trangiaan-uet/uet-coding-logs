@@ -1,0 +1,24 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-2bf10eeq\main.py", line 8, in <module>
+    b.append(tuple(a[i],a[j]))
+             ~~~~~^^^^^^^^^^^
+TypeError: tuple expected at most 1 argument, got 2
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-nywdtcf4\main.py", line 8, in <module>
+    b.append(tuple(a[i],a[j]))
+             ~~~~~^^^^^^^^^^^
+TypeError: tuple expected at most 1 argument, got 2
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-j1dp8brf\main.py", line 8, in <module>
+    b.append(tuple(a[i],a[j]))
+             ~~~~~^^^^^^^^^^^
+TypeError: tuple expected at most 1 argument, got 2
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-a2np9fj6\main.py", line 8, in <module>
+    b.append(tuple(a[i],a[j]))
+             ~~~~~^^^^^^^^^^^
+TypeError: tuple expected at most 1 argument, got 2

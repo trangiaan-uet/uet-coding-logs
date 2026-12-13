@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-4huah0xs\main.py", line 14
+    if nto i -xx:
+           ^
+SyntaxError: invalid syntax
+=== #2 ===
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-r9qxqcxx\main.py", line 14
+    if nto i -xx:
+           ^
+SyntaxError: invalid syntax
+=== #3 ===
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-6r04i09u\main.py", line 14
+    if nto i -xx:
+           ^
+SyntaxError: invalid syntax
+=== #4 ===
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-nvy337q9\main.py", line 14
+    if nto i -xx:
+           ^
+SyntaxError: invalid syntax
+=== #5 ===
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-dc26g1vz\main.py", line 14
+    if nto i -xx:
+           ^
+SyntaxError: invalid syntax

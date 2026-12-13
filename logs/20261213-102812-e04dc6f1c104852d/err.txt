@@ -1,0 +1,50 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-shtxkkjy\main.py", line 6, in <module>
+    s+=a[i]
+TypeError: can only concatenate tuple (not "int") to tuple
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-ig7c8_7e\main.py", line 6, in <module>
+    s+=a[i]
+TypeError: can only concatenate tuple (not "int") to tuple
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-73ss6mg7\main.py", line 6, in <module>
+    s+=a[i]
+TypeError: can only concatenate tuple (not "int") to tuple
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-53zmwy3a\main.py", line 6, in <module>
+    s+=a[i]
+TypeError: can only concatenate tuple (not "int") to tuple
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-oai0wvhw\main.py", line 1, in <module>
+    a=tuple(map(int,input().split()))
+ValueError: invalid literal for int() with base 10: 'a'
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-azj3vn62\main.py", line 6, in <module>
+    s+=a[i]
+TypeError: can only concatenate tuple (not "int") to tuple
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-wmvm7djq\main.py", line 6, in <module>
+    s+=a[i]
+TypeError: can only concatenate tuple (not "int") to tuple
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-vgz1jzsn\main.py", line 6, in <module>
+    s+=a[i]
+TypeError: can only concatenate tuple (not "int") to tuple
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-bo0vvxnx\main.py", line 6, in <module>
+    s+=a[i]
+TypeError: can only concatenate tuple (not "int") to tuple
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-ofbrxt7m\main.py", line 1, in <module>
+    a=tuple(map(int,input().split()))
+ValueError: invalid literal for int() with base 10: 'a'

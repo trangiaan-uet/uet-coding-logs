@@ -1,0 +1,45 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-tc4dbzxd\main.py", line 2, in <module>
+    dic=ast.literal_eval(input().split())
+  File "C:\Users\Tran Gia An\AppData\Local\Programs\Python\Python315\Lib\ast.py", line 64, in literal_eval
+    return _convert_literal(node_or_string)
+  File "C:\Users\Tran Gia An\AppData\Local\Programs\Python\Python315\Lib\ast.py", line 114, in _convert_literal
+    raise ValueError(msg + f': {node!r}')
+ValueError: malformed node or string: ['5']
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-vtdxfd47\main.py", line 2, in <module>
+    dic=ast.literal_eval(input().split())
+  File "C:\Users\Tran Gia An\AppData\Local\Programs\Python\Python315\Lib\ast.py", line 64, in literal_eval
+    return _convert_literal(node_or_string)
+  File "C:\Users\Tran Gia An\AppData\Local\Programs\Python\Python315\Lib\ast.py", line 114, in _convert_literal
+    raise ValueError(msg + f': {node!r}')
+ValueError: malformed node or string: ['3']
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-9udj82cy\main.py", line 2, in <module>
+    dic=ast.literal_eval(input().split())
+  File "C:\Users\Tran Gia An\AppData\Local\Programs\Python\Python315\Lib\ast.py", line 64, in literal_eval
+    return _convert_literal(node_or_string)
+  File "C:\Users\Tran Gia An\AppData\Local\Programs\Python\Python315\Lib\ast.py", line 114, in _convert_literal
+    raise ValueError(msg + f': {node!r}')
+ValueError: malformed node or string: ['3']
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-nsrg9j4l\main.py", line 2, in <module>
+    dic=ast.literal_eval(input().split())
+  File "C:\Users\Tran Gia An\AppData\Local\Programs\Python\Python315\Lib\ast.py", line 64, in literal_eval
+    return _convert_literal(node_or_string)
+  File "C:\Users\Tran Gia An\AppData\Local\Programs\Python\Python315\Lib\ast.py", line 114, in _convert_literal
+    raise ValueError(msg + f': {node!r}')
+ValueError: malformed node or string: ['0']
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-zmw2aaak\main.py", line 2, in <module>
+    dic=ast.literal_eval(input().split())
+  File "C:\Users\Tran Gia An\AppData\Local\Programs\Python\Python315\Lib\ast.py", line 64, in literal_eval
+    return _convert_literal(node_or_string)
+  File "C:\Users\Tran Gia An\AppData\Local\Programs\Python\Python315\Lib\ast.py", line 114, in _convert_literal
+    raise ValueError(msg + f': {node!r}')
+ValueError: malformed node or string: ['4']

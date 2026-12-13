@@ -1,0 +1,12 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-mlp0qwq3\main.py", line 5, in <module>
+    dic[a[i]]=a[i-1]
+                ~^~
+TypeError: unsupported operand type(s) for -: 'str' and 'int'
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-ta1f6mit\main.py", line 5, in <module>
+    dic[a[i]]=a[i-1]
+                ~^~
+TypeError: unsupported operand type(s) for -: 'str' and 'int'

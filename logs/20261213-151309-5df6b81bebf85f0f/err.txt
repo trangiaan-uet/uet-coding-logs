@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-6f1dj1er\main.py", line 15, in <module>
+    print (i.values())
+           ^^^^^^^^
+AttributeError: 'int' object has no attribute 'values'
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-6sun4hau\main.py", line 15, in <module>
+    print (i.values())
+           ^^^^^^^^
+AttributeError: 'int' object has no attribute 'values'
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-ixdrp2e2\main.py", line 15, in <module>
+    print (i.values())
+           ^^^^^^^^
+AttributeError: 'int' object has no attribute 'values'
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-i60oirm2\main.py", line 15, in <module>
+    print (i.values())
+           ^^^^^^^^
+AttributeError: 'int' object has no attribute 'values'
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-qsrjbtec\main.py", line 15, in <module>
+    print (i.values())
+           ^^^^^^^^
+AttributeError: 'int' object has no attribute 'values'

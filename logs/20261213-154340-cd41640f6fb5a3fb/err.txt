@@ -1,0 +1,25 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-m2oaonly\main.py", line 1, in <module>
+    a=list(map,int,input().split())
+TypeError: list expected at most 1 argument, got 3
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-ife_28ij\main.py", line 1, in <module>
+    a=list(map,int,input().split())
+TypeError: list expected at most 1 argument, got 3
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-gr8ac4xf\main.py", line 1, in <module>
+    a=list(map,int,input().split())
+TypeError: list expected at most 1 argument, got 3
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-26l0vthf\main.py", line 1, in <module>
+    a=list(map,int,input().split())
+TypeError: list expected at most 1 argument, got 3
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-vrgqlk46\main.py", line 1, in <module>
+    a=list(map,int,input().split())
+TypeError: list expected at most 1 argument, got 3

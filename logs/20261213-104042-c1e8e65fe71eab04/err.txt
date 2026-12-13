@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-s4j0pgrn\main.py", line 4, in <module>
+    for k,val in b.item():
+                 ^^^^^^
+AttributeError: 'dict' object has no attribute 'item'. Did you mean '.items' instead of '.item'?
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-yar5gyam\main.py", line 4, in <module>
+    for k,val in b.item():
+                 ^^^^^^
+AttributeError: 'dict' object has no attribute 'item'. Did you mean '.items' instead of '.item'?
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-3uf82u03\main.py", line 4, in <module>
+    for k,val in b.item():
+                 ^^^^^^
+AttributeError: 'dict' object has no attribute 'item'. Did you mean '.items' instead of '.item'?
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-5_awobj7\main.py", line 4, in <module>
+    for k,val in b.item():
+                 ^^^^^^
+AttributeError: 'dict' object has no attribute 'item'. Did you mean '.items' instead of '.item'?
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-5t4i2liu\main.py", line 4, in <module>
+    for k,val in b.item():
+                 ^^^^^^
+AttributeError: 'dict' object has no attribute 'item'. Did you mean '.items' instead of '.item'?

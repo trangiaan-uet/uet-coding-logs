@@ -1,0 +1,30 @@
+=== #11 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-nb3vifqu\main.py", line 4, in <module>
+    dic[a[i]]=a[i+1]
+              ~^^^^^
+IndexError: list index out of range
+=== #12 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-u0_i3ybo\main.py", line 4, in <module>
+    dic[a[i]]=a[i+1]
+              ~^^^^^
+IndexError: list index out of range
+=== #13 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-7y1evasc\main.py", line 4, in <module>
+    dic[a[i]]=a[i+1]
+              ~^^^^^
+IndexError: list index out of range
+=== #14 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-1tc_3x7h\main.py", line 4, in <module>
+    dic[a[i]]=a[i+1]
+              ~^^^^^
+IndexError: list index out of range
+=== #15 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-j4__xrlg\main.py", line 4, in <module>
+    dic[a[i]]=a[i+1]
+              ~^^^^^
+IndexError: list index out of range
