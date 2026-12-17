@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-rqnpc4bu\main.py", line 9, in <module>
+    if n[0]<=i and x[1]>=i:
+                   ^
+NameError: name 'x' is not defined
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-i_nys9ak\main.py", line 9, in <module>
+    if n[0]<=i and x[1]>=i:
+                   ^
+NameError: name 'x' is not defined
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-a8kgzskr\main.py", line 9, in <module>
+    if n[0]<=i and x[1]>=i:
+                   ^
+NameError: name 'x' is not defined
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-b1sk6ni5\main.py", line 9, in <module>
+    if n[0]<=i and x[1]>=i:
+                   ^
+NameError: name 'x' is not defined
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-p1pm3um9\main.py", line 9, in <module>
+    if n[0]<=i and x[1]>=i:
+                   ^
+NameError: name 'x' is not defined

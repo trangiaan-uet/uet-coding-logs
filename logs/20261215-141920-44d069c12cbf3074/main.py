@@ -1,0 +1,23 @@
+a=input()
+n=int(input())
+ss=""
+def near9(l,r):
+   global a
+   s=0
+   for i in (l,r+1):
+     if a[i]>=s:
+       s=a[i]
+   for i in (l,r+1):
+     if a[i]==s:
+       return a[i],i
+l=0
+r=len(a)-1+n
+while(len(ss)<=n):
+  x,y=near9(l,r)
+  l=y
+  r=r+y
+print(ss)
+  
+  
+  
+  

@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-5lvesbfx\main.py", line 5, in <module>
+    if not arr[i]%2:
+           ~~~~~~^~
+TypeError: not all arguments converted during string formatting (required 0, got 1)
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-0ycqskco\main.py", line 5, in <module>
+    if not arr[i]%2:
+           ~~~~~~^~
+TypeError: not all arguments converted during string formatting (required 0, got 1)
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-6d68zccy\main.py", line 5, in <module>
+    if not arr[i]%2:
+           ~~~~~~^~
+TypeError: not all arguments converted during string formatting (required 0, got 1)
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-aen4sx5k\main.py", line 5, in <module>
+    if not arr[i]%2:
+           ~~~~~~^~
+TypeError: not all arguments converted during string formatting (required 0, got 1)
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-rsqzp726\main.py", line 5, in <module>
+    if not arr[i]%2:
+           ~~~~~~^~
+TypeError: not all arguments converted during string formatting (required 0, got 1)

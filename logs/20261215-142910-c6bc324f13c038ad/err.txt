@@ -1,0 +1,108 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-69fpum6c\main.py", line 16, in <module>
+    x,y=near9(l,r)
+        ~~~~~^^^^^
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-69fpum6c\main.py", line 8, in near9
+    if int(a[i])>=s:
+           ~^^^
+IndexError: string index out of range
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-qw224bwf\main.py", line 16, in <module>
+    x,y=near9(l,r)
+        ~~~~~^^^^^
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-qw224bwf\main.py", line 8, in near9
+    if int(a[i])>=s:
+           ~^^^
+IndexError: string index out of range
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-ecaxuckc\main.py", line 16, in <module>
+    x,y=near9(l,r)
+        ~~~~~^^^^^
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-ecaxuckc\main.py", line 8, in near9
+    if int(a[i])>=s:
+           ~^^^
+IndexError: string index out of range
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-iwobnxiq\main.py", line 16, in <module>
+    x,y=near9(l,r)
+        ~~~~~^^^^^
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-iwobnxiq\main.py", line 8, in near9
+    if int(a[i])>=s:
+           ~^^^
+IndexError: string index out of range
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-36p_uso8\main.py", line 16, in <module>
+    x,y=near9(l,r)
+        ~~~~~^^^^^
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-36p_uso8\main.py", line 8, in near9
+    if int(a[i])>=s:
+           ~^^^
+IndexError: string index out of range
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-26uvzi4f\main.py", line 16, in <module>
+    x,y=near9(l,r)
+        ~~~~~^^^^^
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-26uvzi4f\main.py", line 8, in near9
+    if int(a[i])>=s:
+           ~^^^
+IndexError: string index out of range
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-6shd7aax\main.py", line 16, in <module>
+    x,y=near9(l,r)
+        ~~~~~^^^^^
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-6shd7aax\main.py", line 8, in near9
+    if int(a[i])>=s:
+           ~^^^
+IndexError: string index out of range
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-dhze98ua\main.py", line 16, in <module>
+    x,y=near9(l,r)
+        ~~~~~^^^^^
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-dhze98ua\main.py", line 8, in near9
+    if int(a[i])>=s:
+           ~^^^
+IndexError: string index out of range
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-loynqhiq\main.py", line 16, in <module>
+    x,y=near9(l,r)
+        ~~~~~^^^^^
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-loynqhiq\main.py", line 8, in near9
+    if int(a[i])>=s:
+           ~^^^
+IndexError: string index out of range
+=== #11 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-5bzgcjvp\main.py", line 16, in <module>
+    x,y=near9(l,r)
+        ~~~~~^^^^^
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-5bzgcjvp\main.py", line 8, in near9
+    if int(a[i])>=s:
+           ~^^^
+IndexError: string index out of range
+=== #13 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-_9ldzf03\main.py", line 16, in <module>
+    x,y=near9(l,r)
+        ~~~~~^^^^^
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-_9ldzf03\main.py", line 8, in near9
+    if int(a[i])>=s:
+           ~^^^
+IndexError: string index out of range
+=== #14 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-rpv8tb99\main.py", line 16, in <module>
+    x,y=near9(l,r)
+        ~~~~~^^^^^
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-rpv8tb99\main.py", line 8, in near9
+    if int(a[i])>=s:
+           ~^^^
+IndexError: string index out of range

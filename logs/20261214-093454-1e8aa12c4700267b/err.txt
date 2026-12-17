@@ -1,0 +1,45 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-v1qx5zr3\main.py", line 8, in <module>
+    print(bbsort(a))
+          ~~~~~~^^^
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-v1qx5zr3\main.py", line 4, in bbsort
+    if arr[j]>arr[j+1]:
+              ~~~^^^^^
+IndexError: list index out of range
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-7qbg0mq0\main.py", line 8, in <module>
+    print(bbsort(a))
+          ~~~~~~^^^
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-7qbg0mq0\main.py", line 4, in bbsort
+    if arr[j]>arr[j+1]:
+              ~~~^^^^^
+IndexError: list index out of range
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-5qwqv0u8\main.py", line 8, in <module>
+    print(bbsort(a))
+          ~~~~~~^^^
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-5qwqv0u8\main.py", line 4, in bbsort
+    if arr[j]>arr[j+1]:
+              ~~~^^^^^
+IndexError: list index out of range
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-8vk8nq9q\main.py", line 8, in <module>
+    print(bbsort(a))
+          ~~~~~~^^^
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-8vk8nq9q\main.py", line 4, in bbsort
+    if arr[j]>arr[j+1]:
+              ~~~^^^^^
+IndexError: list index out of range
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-muyi4gf_\main.py", line 8, in <module>
+    print(bbsort(a))
+          ~~~~~~^^^
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-muyi4gf_\main.py", line 4, in bbsort
+    if arr[j]>arr[j+1]:
+              ~~~^^^^^
+IndexError: list index out of range

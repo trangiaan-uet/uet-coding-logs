@@ -1,0 +1,189 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-zhwg5qhl\main.py", line 16, in <module>
+    x,y=near9(l,r)
+        ~~~~~^^^^^
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-zhwg5qhl\main.py", line 8, in near9
+    if a[i]>=s:
+       ^^^^^^^
+TypeError: '>=' not supported between instances of 'str' and 'int'
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-dvrvyn9a\main.py", line 16, in <module>
+    x,y=near9(l,r)
+        ~~~~~^^^^^
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-dvrvyn9a\main.py", line 8, in near9
+    if a[i]>=s:
+       ^^^^^^^
+TypeError: '>=' not supported between instances of 'str' and 'int'
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-ugh1l80m\main.py", line 16, in <module>
+    x,y=near9(l,r)
+        ~~~~~^^^^^
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-ugh1l80m\main.py", line 8, in near9
+    if a[i]>=s:
+       ^^^^^^^
+TypeError: '>=' not supported between instances of 'str' and 'int'
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-7fc4b25s\main.py", line 16, in <module>
+    x,y=near9(l,r)
+        ~~~~~^^^^^
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-7fc4b25s\main.py", line 8, in near9
+    if a[i]>=s:
+       ^^^^^^^
+TypeError: '>=' not supported between instances of 'str' and 'int'
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-v761hpqo\main.py", line 16, in <module>
+    x,y=near9(l,r)
+        ~~~~~^^^^^
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-v761hpqo\main.py", line 8, in near9
+    if a[i]>=s:
+       ^^^^^^^
+TypeError: '>=' not supported between instances of 'str' and 'int'
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-op5ke6i4\main.py", line 16, in <module>
+    x,y=near9(l,r)
+        ~~~~~^^^^^
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-op5ke6i4\main.py", line 8, in near9
+    if a[i]>=s:
+       ^^^^^^^
+TypeError: '>=' not supported between instances of 'str' and 'int'
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-463dw9mp\main.py", line 16, in <module>
+    x,y=near9(l,r)
+        ~~~~~^^^^^
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-463dw9mp\main.py", line 8, in near9
+    if a[i]>=s:
+       ^^^^^^^
+TypeError: '>=' not supported between instances of 'str' and 'int'
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-ymjztrtk\main.py", line 16, in <module>
+    x,y=near9(l,r)
+        ~~~~~^^^^^
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-ymjztrtk\main.py", line 8, in near9
+    if a[i]>=s:
+       ^^^^^^^
+TypeError: '>=' not supported between instances of 'str' and 'int'
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-zezvxgn5\main.py", line 16, in <module>
+    x,y=near9(l,r)
+        ~~~~~^^^^^
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-zezvxgn5\main.py", line 8, in near9
+    if a[i]>=s:
+       ^^^^^^^
+TypeError: '>=' not supported between instances of 'str' and 'int'
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-9e5wyczr\main.py", line 16, in <module>
+    x,y=near9(l,r)
+        ~~~~~^^^^^
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-9e5wyczr\main.py", line 8, in near9
+    if a[i]>=s:
+       ^^^^^^^
+TypeError: '>=' not supported between instances of 'str' and 'int'
+=== #11 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-qn_jmsyx\main.py", line 16, in <module>
+    x,y=near9(l,r)
+        ~~~~~^^^^^
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-qn_jmsyx\main.py", line 8, in near9
+    if a[i]>=s:
+       ^^^^^^^
+TypeError: '>=' not supported between instances of 'str' and 'int'
+=== #12 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-r6xjc4t3\main.py", line 16, in <module>
+    x,y=near9(l,r)
+        ~~~~~^^^^^
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-r6xjc4t3\main.py", line 8, in near9
+    if a[i]>=s:
+       ^^^^^^^
+TypeError: '>=' not supported between instances of 'str' and 'int'
+=== #13 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-evrzdiql\main.py", line 16, in <module>
+    x,y=near9(l,r)
+        ~~~~~^^^^^
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-evrzdiql\main.py", line 8, in near9
+    if a[i]>=s:
+       ^^^^^^^
+TypeError: '>=' not supported between instances of 'str' and 'int'
+=== #14 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-zbf9plmg\main.py", line 16, in <module>
+    x,y=near9(l,r)
+        ~~~~~^^^^^
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-zbf9plmg\main.py", line 8, in near9
+    if a[i]>=s:
+       ^^^^^^^
+TypeError: '>=' not supported between instances of 'str' and 'int'
+=== #15 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-a1lb56hz\main.py", line 16, in <module>
+    x,y=near9(l,r)
+        ~~~~~^^^^^
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-a1lb56hz\main.py", line 8, in near9
+    if a[i]>=s:
+       ^^^^^^^
+TypeError: '>=' not supported between instances of 'str' and 'int'
+=== #16 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-0ryx7aqv\main.py", line 16, in <module>
+    x,y=near9(l,r)
+        ~~~~~^^^^^
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-0ryx7aqv\main.py", line 8, in near9
+    if a[i]>=s:
+       ^^^^^^^
+TypeError: '>=' not supported between instances of 'str' and 'int'
+=== #17 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-ariohqn1\main.py", line 16, in <module>
+    x,y=near9(l,r)
+        ~~~~~^^^^^
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-ariohqn1\main.py", line 8, in near9
+    if a[i]>=s:
+       ^^^^^^^
+TypeError: '>=' not supported between instances of 'str' and 'int'
+=== #18 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-ty4kp7dw\main.py", line 16, in <module>
+    x,y=near9(l,r)
+        ~~~~~^^^^^
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-ty4kp7dw\main.py", line 8, in near9
+    if a[i]>=s:
+       ^^^^^^^
+TypeError: '>=' not supported between instances of 'str' and 'int'
+=== #19 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-q18hoskc\main.py", line 16, in <module>
+    x,y=near9(l,r)
+        ~~~~~^^^^^
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-q18hoskc\main.py", line 8, in near9
+    if a[i]>=s:
+       ^^^^^^^
+TypeError: '>=' not supported between instances of 'str' and 'int'
+=== #20 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-ekekmahv\main.py", line 16, in <module>
+    x,y=near9(l,r)
+        ~~~~~^^^^^
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-ekekmahv\main.py", line 8, in near9
+    if a[i]>=s:
+       ^^^^^^^
+TypeError: '>=' not supported between instances of 'str' and 'int'
+=== #21 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-99h1vhdm\main.py", line 16, in <module>
+    x,y=near9(l,r)
+        ~~~~~^^^^^
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-99h1vhdm\main.py", line 8, in near9
+    if a[i]>=s:
+       ^^^^^^^
+TypeError: '>=' not supported between instances of 'str' and 'int'

@@ -1,0 +1,935 @@
+=== #1 ===
+5
+Anastatia 
+Alice 
+Ariel 
+Aurora 
+Nemo
+=== #2 ===
+10
+Big Al
+Belle
+Bert
+Nemo
+Aurora
+Alice
+Beast
+Anastatia
+Ariel
+Baloo
+=== #3 ===
+20
+Bert
+Alice
+Cinderella
+Big Al
+Baloo
+Nemo
+Beast
+Brer Rabbit
+Brer Bear
+Clopin
+Cinderella's Mice
+Aurora
+Brer Fox
+Belle
+Bullseye
+Chewbaka
+Anastatia
+Ariel
+Captain Hook
+Buzz
+=== #4 ===
+30
+Brer Rabbit
+Donald Duck
+Cruella De Ville
+Cinderella
+Captain Hook
+Nemo
+Esmeralda
+Beast
+Alice
+Cinderella's Mice
+Aurora
+Chewbaka
+Evil Queen
+Belle
+Bullseye
+Anastatia
+Buzz
+Clopin
+Daisy Duck
+Bert
+Eeyore
+Brer Bear
+Ariel
+Dwarfs
+Fairy Godmother
+Brer Fox
+Baloo
+Ewoks
+Drizella
+Big Al
+=== #5 ===
+10
+Nemo
+Big Al
+Belle
+Bert
+Aurora
+Alice
+Beast
+Anastatia
+Ariel
+Baloo
+=== #6 ===
+5
+Anastatia 
+Alice 
+Ariel 
+Aurora 
+Nemo
+=== #7 ===
+10
+Big Al
+Belle
+Bert
+Nemo
+Aurora
+Alice
+Beast
+Anastatia
+Ariel
+Baloo
+=== #8 ===
+20
+Bert
+Alice
+Cinderella
+Big Al
+Baloo
+Nemo
+Beast
+Brer Rabbit
+Brer Bear
+Clopin
+Cinderella's Mice
+Aurora
+Brer Fox
+Belle
+Bullseye
+Chewbaka
+Anastatia
+Ariel
+Captain Hook
+Buzz
+=== #9 ===
+30
+Brer Rabbit
+Donald Duck
+Cruella De Ville
+Cinderella
+Captain Hook
+Nemo
+Esmeralda
+Beast
+Alice
+Cinderella's Mice
+Aurora
+Chewbaka
+Evil Queen
+Belle
+Bullseye
+Anastatia
+Buzz
+Clopin
+Daisy Duck
+Bert
+Eeyore
+Brer Bear
+Ariel
+Dwarfs
+Fairy Godmother
+Brer Fox
+Baloo
+Ewoks
+Drizella
+Big Al
+=== #10 ===
+10
+Nemo
+Big Al
+Belle
+Bert
+Aurora
+Alice
+Beast
+Anastatia
+Ariel
+Baloo
+=== #11 ===
+5
+Anastatia 
+Alice 
+Ariel 
+Aurora 
+Nemo
+=== #12 ===
+10
+Big Al
+Belle
+Bert
+Nemo
+Aurora
+Alice
+Beast
+Anastatia
+Ariel
+Baloo
+=== #13 ===
+20
+Bert
+Alice
+Cinderella
+Big Al
+Baloo
+Nemo
+Beast
+Brer Rabbit
+Brer Bear
+Clopin
+Cinderella's Mice
+Aurora
+Brer Fox
+Belle
+Bullseye
+Chewbaka
+Anastatia
+Ariel
+Captain Hook
+Buzz
+=== #14 ===
+30
+Brer Rabbit
+Donald Duck
+Cruella De Ville
+Cinderella
+Captain Hook
+Nemo
+Esmeralda
+Beast
+Alice
+Cinderella's Mice
+Aurora
+Chewbaka
+Evil Queen
+Belle
+Bullseye
+Anastatia
+Buzz
+Clopin
+Daisy Duck
+Bert
+Eeyore
+Brer Bear
+Ariel
+Dwarfs
+Fairy Godmother
+Brer Fox
+Baloo
+Ewoks
+Drizella
+Big Al
+=== #15 ===
+10
+Nemo
+Big Al
+Belle
+Bert
+Aurora
+Alice
+Beast
+Anastatia
+Ariel
+Baloo
+=== #16 ===
+5
+Anastatia 
+Alice 
+Ariel 
+Aurora 
+Nemo
+=== #17 ===
+10
+Big Al
+Belle
+Bert
+Nemo
+Aurora
+Alice
+Beast
+Anastatia
+Ariel
+Baloo
+=== #18 ===
+20
+Bert
+Alice
+Cinderella
+Big Al
+Baloo
+Nemo
+Beast
+Brer Rabbit
+Brer Bear
+Clopin
+Cinderella's Mice
+Aurora
+Brer Fox
+Belle
+Bullseye
+Chewbaka
+Anastatia
+Ariel
+Captain Hook
+Buzz
+=== #19 ===
+30
+Brer Rabbit
+Donald Duck
+Cruella De Ville
+Cinderella
+Captain Hook
+Nemo
+Esmeralda
+Beast
+Alice
+Cinderella's Mice
+Aurora
+Chewbaka
+Evil Queen
+Belle
+Bullseye
+Anastatia
+Buzz
+Clopin
+Daisy Duck
+Bert
+Eeyore
+Brer Bear
+Ariel
+Dwarfs
+Fairy Godmother
+Brer Fox
+Baloo
+Ewoks
+Drizella
+Big Al
+=== #20 ===
+10
+Nemo
+Big Al
+Belle
+Bert
+Aurora
+Alice
+Beast
+Anastatia
+Ariel
+Baloo
+=== #21 ===
+5
+Anastatia 
+Alice 
+Ariel 
+Aurora 
+Nemo
+=== #22 ===
+10
+Big Al
+Belle
+Bert
+Nemo
+Aurora
+Alice
+Beast
+Anastatia
+Ariel
+Baloo
+=== #23 ===
+20
+Bert
+Alice
+Cinderella
+Big Al
+Baloo
+Nemo
+Beast
+Brer Rabbit
+Brer Bear
+Clopin
+Cinderella's Mice
+Aurora
+Brer Fox
+Belle
+Bullseye
+Chewbaka
+Anastatia
+Ariel
+Captain Hook
+Buzz
+=== #24 ===
+30
+Brer Rabbit
+Donald Duck
+Cruella De Ville
+Cinderella
+Captain Hook
+Nemo
+Esmeralda
+Beast
+Alice
+Cinderella's Mice
+Aurora
+Chewbaka
+Evil Queen
+Belle
+Bullseye
+Anastatia
+Buzz
+Clopin
+Daisy Duck
+Bert
+Eeyore
+Brer Bear
+Ariel
+Dwarfs
+Fairy Godmother
+Brer Fox
+Baloo
+Ewoks
+Drizella
+Big Al
+=== #25 ===
+10
+Nemo
+Big Al
+Belle
+Bert
+Aurora
+Alice
+Beast
+Anastatia
+Ariel
+Baloo
+=== #26 ===
+5
+Anastatia 
+Alice 
+Ariel 
+Aurora 
+Nemo
+=== #27 ===
+10
+Big Al
+Belle
+Bert
+Nemo
+Aurora
+Alice
+Beast
+Anastatia
+Ariel
+Baloo
+=== #28 ===
+20
+Bert
+Alice
+Cinderella
+Big Al
+Baloo
+Nemo
+Beast
+Brer Rabbit
+Brer Bear
+Clopin
+Cinderella's Mice
+Aurora
+Brer Fox
+Belle
+Bullseye
+Chewbaka
+Anastatia
+Ariel
+Captain Hook
+Buzz
+=== #29 ===
+30
+Brer Rabbit
+Donald Duck
+Cruella De Ville
+Cinderella
+Captain Hook
+Nemo
+Esmeralda
+Beast
+Alice
+Cinderella's Mice
+Aurora
+Chewbaka
+Evil Queen
+Belle
+Bullseye
+Anastatia
+Buzz
+Clopin
+Daisy Duck
+Bert
+Eeyore
+Brer Bear
+Ariel
+Dwarfs
+Fairy Godmother
+Brer Fox
+Baloo
+Ewoks
+Drizella
+Big Al
+=== #30 ===
+10
+Nemo
+Big Al
+Belle
+Bert
+Aurora
+Alice
+Beast
+Anastatia
+Ariel
+Baloo
+=== #31 ===
+5
+Anastatia 
+Alice 
+Ariel 
+Aurora 
+Nemo
+=== #32 ===
+10
+Big Al
+Belle
+Bert
+Nemo
+Aurora
+Alice
+Beast
+Anastatia
+Ariel
+Baloo
+=== #33 ===
+20
+Bert
+Alice
+Cinderella
+Big Al
+Baloo
+Nemo
+Beast
+Brer Rabbit
+Brer Bear
+Clopin
+Cinderella's Mice
+Aurora
+Brer Fox
+Belle
+Bullseye
+Chewbaka
+Anastatia
+Ariel
+Captain Hook
+Buzz
+=== #34 ===
+30
+Brer Rabbit
+Donald Duck
+Cruella De Ville
+Cinderella
+Captain Hook
+Nemo
+Esmeralda
+Beast
+Alice
+Cinderella's Mice
+Aurora
+Chewbaka
+Evil Queen
+Belle
+Bullseye
+Anastatia
+Buzz
+Clopin
+Daisy Duck
+Bert
+Eeyore
+Brer Bear
+Ariel
+Dwarfs
+Fairy Godmother
+Brer Fox
+Baloo
+Ewoks
+Drizella
+Big Al
+=== #35 ===
+10
+Nemo
+Big Al
+Belle
+Bert
+Aurora
+Alice
+Beast
+Anastatia
+Ariel
+Baloo
+=== #36 ===
+5
+Anastatia 
+Alice 
+Ariel 
+Aurora 
+Nemo
+=== #37 ===
+10
+Big Al
+Belle
+Bert
+Nemo
+Aurora
+Alice
+Beast
+Anastatia
+Ariel
+Baloo
+=== #38 ===
+20
+Bert
+Alice
+Cinderella
+Big Al
+Baloo
+Nemo
+Beast
+Brer Rabbit
+Brer Bear
+Clopin
+Cinderella's Mice
+Aurora
+Brer Fox
+Belle
+Bullseye
+Chewbaka
+Anastatia
+Ariel
+Captain Hook
+Buzz
+=== #39 ===
+30
+Brer Rabbit
+Donald Duck
+Cruella De Ville
+Cinderella
+Captain Hook
+Nemo
+Esmeralda
+Beast
+Alice
+Cinderella's Mice
+Aurora
+Chewbaka
+Evil Queen
+Belle
+Bullseye
+Anastatia
+Buzz
+Clopin
+Daisy Duck
+Bert
+Eeyore
+Brer Bear
+Ariel
+Dwarfs
+Fairy Godmother
+Brer Fox
+Baloo
+Ewoks
+Drizella
+Big Al
+=== #40 ===
+10
+Nemo
+Big Al
+Belle
+Bert
+Aurora
+Alice
+Beast
+Anastatia
+Ariel
+Baloo
+=== #41 ===
+5
+Anastatia 
+Alice 
+Ariel 
+Aurora 
+Nemo
+=== #42 ===
+10
+Big Al
+Belle
+Bert
+Nemo
+Aurora
+Alice
+Beast
+Anastatia
+Ariel
+Baloo
+=== #43 ===
+20
+Bert
+Alice
+Cinderella
+Big Al
+Baloo
+Nemo
+Beast
+Brer Rabbit
+Brer Bear
+Clopin
+Cinderella's Mice
+Aurora
+Brer Fox
+Belle
+Bullseye
+Chewbaka
+Anastatia
+Ariel
+Captain Hook
+Buzz
+=== #44 ===
+30
+Brer Rabbit
+Donald Duck
+Cruella De Ville
+Cinderella
+Captain Hook
+Nemo
+Esmeralda
+Beast
+Alice
+Cinderella's Mice
+Aurora
+Chewbaka
+Evil Queen
+Belle
+Bullseye
+Anastatia
+Buzz
+Clopin
+Daisy Duck
+Bert
+Eeyore
+Brer Bear
+Ariel
+Dwarfs
+Fairy Godmother
+Brer Fox
+Baloo
+Ewoks
+Drizella
+Big Al
+=== #45 ===
+10
+Nemo
+Big Al
+Belle
+Bert
+Aurora
+Alice
+Beast
+Anastatia
+Ariel
+Baloo
+=== #46 ===
+5
+Anastatia 
+Alice 
+Ariel 
+Aurora 
+Nemo
+=== #47 ===
+10
+Big Al
+Belle
+Bert
+Nemo
+Aurora
+Alice
+Beast
+Anastatia
+Ariel
+Baloo
+=== #48 ===
+20
+Bert
+Alice
+Cinderella
+Big Al
+Baloo
+Nemo
+Beast
+Brer Rabbit
+Brer Bear
+Clopin
+Cinderella's Mice
+Aurora
+Brer Fox
+Belle
+Bullseye
+Chewbaka
+Anastatia
+Ariel
+Captain Hook
+Buzz
+=== #49 ===
+30
+Brer Rabbit
+Donald Duck
+Cruella De Ville
+Cinderella
+Captain Hook
+Nemo
+Esmeralda
+Beast
+Alice
+Cinderella's Mice
+Aurora
+Chewbaka
+Evil Queen
+Belle
+Bullseye
+Anastatia
+Buzz
+Clopin
+Daisy Duck
+Bert
+Eeyore
+Brer Bear
+Ariel
+Dwarfs
+Fairy Godmother
+Brer Fox
+Baloo
+Ewoks
+Drizella
+Big Al
+=== #50 ===
+10
+Nemo
+Big Al
+Belle
+Bert
+Aurora
+Alice
+Beast
+Anastatia
+Ariel
+Baloo
+=== #51 ===
+5
+Anastatia 
+Alice 
+Ariel 
+Aurora 
+Nemo
+=== #52 ===
+10
+Big Al
+Belle
+Bert
+Nemo
+Aurora
+Alice
+Beast
+Anastatia
+Ariel
+Baloo
+=== #53 ===
+20
+Bert
+Alice
+Cinderella
+Big Al
+Baloo
+Nemo
+Beast
+Brer Rabbit
+Brer Bear
+Clopin
+Cinderella's Mice
+Aurora
+Brer Fox
+Belle
+Bullseye
+Chewbaka
+Anastatia
+Ariel
+Captain Hook
+Buzz
+=== #54 ===
+30
+Brer Rabbit
+Donald Duck
+Cruella De Ville
+Cinderella
+Captain Hook
+Nemo
+Esmeralda
+Beast
+Alice
+Cinderella's Mice
+Aurora
+Chewbaka
+Evil Queen
+Belle
+Bullseye
+Anastatia
+Buzz
+Clopin
+Daisy Duck
+Bert
+Eeyore
+Brer Bear
+Ariel
+Dwarfs
+Fairy Godmother
+Brer Fox
+Baloo
+Ewoks
+Drizella
+Big Al
+=== #55 ===
+10
+Nemo
+Big Al
+Belle
+Bert
+Aurora
+Alice
+Beast
+Anastatia
+Ariel
+Baloo

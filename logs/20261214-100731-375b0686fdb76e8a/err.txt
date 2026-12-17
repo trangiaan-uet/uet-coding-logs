@@ -1,0 +1,20 @@
+=== #1 ===
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-132deix_\main.py", line 2
+    x=int(input())
+IndentationError: unexpected indent
+=== #2 ===
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-wkhokzvh\main.py", line 2
+    x=int(input())
+IndentationError: unexpected indent
+=== #3 ===
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-y704ybuy\main.py", line 2
+    x=int(input())
+IndentationError: unexpected indent
+=== #4 ===
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-fh0to2nj\main.py", line 2
+    x=int(input())
+IndentationError: unexpected indent
+=== #5 ===
+  File "C:\Users\TRANGI~1\AppData\Local\Temp\py-run-u6l1g9r_\main.py", line 2
+    x=int(input())
+IndentationError: unexpected indent
